@@ -1,4 +1,4 @@
-# hdrezka-client-releases
+# hdunrezka-releases
 
 ## Installation
 ### Windows/MacOS:
@@ -12,4 +12,4 @@ sudo apt install libfuse2
 ```
 Give execution permissions to .AppImage with ```chmod +x path_to_AppImage```  
 Execute it via ```path_to_AppImage``` or just create **.desktop** entry.  
-You can download icon file ```hdrezka-client-icon.png``` from above
+You can download icon file ```hdunrezka-icon.png``` from above
