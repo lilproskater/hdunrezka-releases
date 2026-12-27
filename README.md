@@ -1,4 +1,10 @@
-# hdunrezka-releases
+<p align="center">
+  <img src="hdunrezka-icon.png" alt="HDunrezka icon" width="160">
+</p>
+
+<h1 align="center">HDunrezka</h1>
+
+<p align="center">Unofficial app for HDrezka<br>Windows · macOS · Linux</p>
 
 ## Installation
 ### Windows/MacOS:
